@@ -1,5 +1,5 @@
-:HL["/escala/_next/static/chunks/1_20mbmin4und.css","style"]
+:HL["/escala/_next/static/chunks/0so8-n8b0_l-h.css","style"]
 :HL["/escala/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"nova-senha","h":96,"c":"$Q2"}]]
-0:{"b":"90sdXz97SQgx0X3z9f-9W","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"GixsMru8mSJ76j_yLI2H3","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
