@@ -1,4 +1,4 @@
-:HL["/escala/_next/static/chunks/1_aayru-l61y4.css","style"]
+:HL["/escala/_next/static/chunks/0pcq4us9zn4bb.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"aPePSL63aNTDBRYI1dTHV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"jdaghSERsdgP36PRvzz3S","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
